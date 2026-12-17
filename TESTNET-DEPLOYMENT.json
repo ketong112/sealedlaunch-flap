@@ -1,0 +1,116 @@
+{
+  "txs": {
+    "deployFactory": {
+      "hash": "0x3b10f074d486b831733d8153c6c71160c21314ff6c93f94d364de8d30b95db20",
+      "block": 149056101,
+      "nonce": 8,
+      "gasUsed": "4223420",
+      "gasCostTbnb": "0.000422342",
+      "contractAddress": "0x4809F07F5A704fF2e59Ae948Ea05Ac5473BBB11D"
+    },
+    "newLauncherL1": {
+      "hash": "0xbcc5b9b3981bc7fb046ae2ed255dee1e0f00c2c6ae1eb8cfd6e95e50c23baf8b",
+      "block": 149056113,
+      "nonce": 9,
+      "gasUsed": "2646138",
+      "gasCostTbnb": "0.0002646138"
+    },
+    "newLauncherL2": {
+      "hash": "0x3efa4bd074afc51af54c13b3e935fda990cdfb43b473d664a44230b966be3472",
+      "block": 149056125,
+      "nonce": 10,
+      "gasUsed": "2629014",
+      "gasCostTbnb": "0.0002629014"
+    },
+    "commitL1": {
+      "hash": "0x462af8cd8c9ba96af1ef816f9cc5dbab6537e5aad00a0fc08ca33f779719f9f5",
+      "block": 149056130,
+      "nonce": 11,
+      "gasUsed": "117054",
+      "gasCostTbnb": "0.0000117054"
+    },
+    "commitL2": {
+      "hash": "0xf55ff7dee8c697b68900620b7544797ac92d04a256fc5be787ad2ecd44ab8122",
+      "block": 149056141,
+      "nonce": 12,
+      "gasUsed": "117054",
+      "gasCostTbnb": "0.0000117054"
+    },
+    "revealL1": {
+      "hash": "0x88f6ca23d326b52f021b3731d07daadbfd883201e7c78c11402d438f24234a03",
+      "block": 149056474,
+      "nonce": 13,
+      "gasUsed": "103165",
+      "gasCostTbnb": "0.0000103165"
+    },
+    "revealL2": {
+      "hash": "0xd653a630f815b6d6b530fb650e3de51278c6852a43aaf64689d622abc556cb62",
+      "block": 149056495,
+      "nonce": 15,
+      "gasUsed": "103165",
+      "gasCostTbnb": "0.0000103165"
+    },
+    "finalizeL1": {
+      "hash": "0x59e49dcaaabf2027f183dfc0ea4a56681edd745c4e17c5fbd6b9fbc665612ef1",
+      "block": 149057003,
+      "nonce": 26,
+      "gasUsed": "163712",
+      "gasCostTbnb": "0.0000163712"
+    },
+    "claimL1": {
+      "hash": "0x273c86df53c0a453e762df7faeed02528b9e434aa6a6ab0c62accc6a4dca8ea9",
+      "block": 149057019,
+      "nonce": 27,
+      "gasUsed": "46819",
+      "gasCostTbnb": "0.0000046819"
+    }
+  },
+  "gasSpentWei": "1014954100000000",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet.bnbchain.org",
+  "portal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "deployer": "0x627d592c2C23681119Ccc68211F1520A92a71A23",
+  "balanceStart": "0.2626214881",
+  "saltLockFee": "0.005",
+  "factory": "0x4809F07F5A704fF2e59Ae948Ea05Ac5473BBB11D",
+  "launcherL1Simulated": "0x9b5b74165049A5e675130E57712b4653a0d6A0E7",
+  "launcherL1": "0x9b5b74165049A5e675130E57712b4653a0d6A0E7",
+  "launcherL1Config": {
+    "depositAmount": "0.001",
+    "reservePrice": "0.000000001",
+    "minRaise": "0.0006",
+    "commitDuration": 150,
+    "revealDuration": 240,
+    "salt": "0x5345e60144f15e189d7df2c888a6b2dee2b320446d942ca4593c06be0d282d9a",
+    "saltMined7777": false,
+    "saltLockPaid": false
+  },
+  "launcherL2Simulated": "0x30A8C03233B1fDA79FeB26C25Cd00D59C69FcEf9",
+  "launcherL2": "0x30A8C03233B1fDA79FeB26C25Cd00D59C69FcEf9",
+  "launcherL2Config": {
+    "depositAmount": "0.001",
+    "reservePrice": "0.000000001",
+    "minRaise": "0.0004",
+    "commitDuration": 150,
+    "revealDuration": 240,
+    "salt": "0x00556eaec1b2bfeb99b01191338622f116e31862899dae0c21226b174c9faed2",
+    "saltMined7777": false,
+    "saltLockPaid": false
+  },
+  "bidSaltL1": "0x4f4f497258d96e5df076f053288fdff1ee263d8d43beee26c8dacbff9a1ee264",
+  "bidSaltL2": "0x93c1d15b71eea45bda09ca682a5fce4b4de1f7b264c7ce7f1988ed9a4ff6c29d",
+  "finalizeL2Simulation": {
+    "ok": false,
+    "message": "execution reverted (unknown custom error)",
+    "data": "0xca4c5b2d000000000000000000000000e2ba7fe4c03d0581754e7b95a90fc716041c831a"
+  },
+  "balanceEnd": "0.2624049023",
+  "nonceEnd": 28,
+  "gasSpentTbnb": "0.0010149541",
+  "factoryCodeBytes": 19322,
+  "launcherL1Phase": 3,
+  "launcherL2Phase": 1,
+  "launcherL1Balance": "0.0",
+  "launcherL2Balance": "0.001",
+  "verifiedAtBlock": 149057029
+}

@@ -1,0 +1,43 @@
+# X post draft final, Flap track
+
+Status: draft final LOKAL, BELUM posting. Gerbang izin: sebelum posting,
+platform dan handle akun utama disebut dan dicocokkan, teks persis ini
+ditunjukkan ke user, lalu tunggu izin eksplisit untuk posting itu. Izin
+garapan bukan izin posting. Placeholder link diganti hanya sesudah codebase,
+website, dan video benar benar publik.
+
+## Main post
+
+Public launch auctions leak intent. Every bid is visible while the window is
+open, so whales react, copycats follow and snipers wait for the last block.
+
+SealedLaunch is a sealed bid auction built as a Flap Pool Launch Launcher for
+the BNB Privacy Hackathon.
+
+Bids stay hidden until reveal. Everyone posts the same deposit, so deposit
+size leaks nothing. One clearing price for all winners, refunds for losers and
+excess, non reveal is slashed. The raise seeds the Flap pool and winners claim
+from the reserve tranche.
+
+Proven on BSC testnet through the real Flap Portal: factory deployed, two
+launchers created, live commit and reveal, soft cap cancel with full refund.
+Honest limit: a successful token launch is NOT proven yet. Finalize on the
+second launcher reverted in simulation inside the Portal launch path, so it
+was not broadcast and no testnet token exists. Bid privacy until reveal, not
+anonymity. Addresses and reveals are public, and we say so in the README.
+
+Code: [SESUDAH APPROVAL]
+Demo: [SESUDAH APPROVAL]
+Video: [SESUDAH APPROVAL]
+
+## Optional follow up post
+
+How it works: commit a hash of price, quantity and salt with a uniform
+deposit. Reveal in the second window. Highest prices fill first, the marginal
+tier shares pro rata, everyone filled pays the clearing price. Below the soft
+cap the auction cancels and deposits come back.
+
+Built on the Flap Pool Launch Portal flow: Portal.newLauncher creates the
+Launcher, launchTaxTokenV2 seeds the pool, the tranche returns through the
+EXPLICIT distribution for claims. That last launch step is proven only
+against a local mock Portal so far, labelled as a mock in the README.
